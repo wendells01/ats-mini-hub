@@ -7,8 +7,8 @@
       "fid": "ats-mini-original",
       "name": "ATS Mini Original",
       "author": "esp32-si4732",
-      "version": "v2.46",
-      "file": "https://github.com/wendells01/ats-mini-hub/releases/download/ats-mini-original-v2.46/ats-mini-original-v2.46-merged.bin",
+      "version": "v2.47",
+      "file": "https://github.com/wendells01/ats-mini-hub/releases/download/ats-mini-original-v2.47/ats-mini-original-v2.47-merged.bin",
       "star": false
     },
     {
@@ -67,6 +67,15 @@
       "fid": "ats-mini-original",
       "star": false,
       "versions": [
+        {
+          "version": "v2.47",
+          "published_at": "2026-11-28T18:07:14Z",
+          "file": "https://github.com/wendells01/ats-mini-hub/releases/download/ats-mini-original-v2.47/ats-mini-original-v2.47-merged.bin",
+          "image_size": 8388608,
+          "app_offset": 65536,
+          "app_size": 1827104,
+          "direct_file": "https://api.github.com/repos/wendells01/ats-mini-hub/git/blobs/90a4a1ecdf278fe1cf3f9bbd7c00b2faf2b9d203"
+        },
         {
           "version": "v2.46",
           "published_at": "2026-11-18T12:22:08Z",
@@ -179,8 +188,16 @@
           "app_size": 2052720,
           "direct_file": "https://api.github.com/repos/wendells01/ats-mini-hub/git/blobs/bee50409e23dd96fc1a7f7bd9b93397fdef27870",
           "data_partitions": [
-            { "label": "littlefs", "subtype": 131, "size": 458752 },
-            { "label": "settings", "subtype": 2, "size": 65536 }
+            {
+              "label": "littlefs",
+              "subtype": 131,
+              "size": 458752
+            },
+            {
+              "label": "settings",
+              "subtype": 2,
+              "size": 65536
+            }
           ]
         }
       ]
@@ -200,8 +217,16 @@
           "app_size": 1722624,
           "direct_file": "https://api.github.com/repos/wendells01/ats-mini-hub/git/blobs/361d39ce2c1e7f9643ef6ee0540da3c9f8b0db4e",
           "data_partitions": [
-            { "label": "littlefs", "subtype": 131, "size": 458752 },
-            { "label": "settings", "subtype": 2, "size": 65536 }
+            {
+              "label": "littlefs",
+              "subtype": 131,
+              "size": 458752
+            },
+            {
+              "label": "settings",
+              "subtype": 2,
+              "size": 65536
+            }
           ]
         }
       ]
