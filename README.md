@@ -8,7 +8,7 @@ Fetched at runtime by the Launcher firmware — see `ats-mini-ota.json`.
 | fid | name | source release (tag) | image_size | appSize (app slice) | data partition |
 |---|---|---|---|---|---|
 | `bruce-ats-mini` | Bruce ATS Mini | [`wendells01/bruce-ats-mini` `v1.17.2-ats-mini`](https://github.com/wendells01/bruce-ats-mini/releases/tag/v1.17.2-ats-mini) (ATS Mini hardware profile; previous versions retained as rollback) | 3906384 | 3840848 | spiffs 0x82, USE_REMAINING |
-| `ats-mini-ft710` | ATS Mini FT710 EXP | Experimental OSPI build `aa1737d`; physical radio validation pending | 8388608 | 1841232 | littlefs 0x83 + settings NVS; Launcher v1.0.5+ |
+| `ats-mini-ft710` | ATS Mini FT710 EXP | Experimental OSPI build `66013ee`; physical radio validation pending | 8388608 | 1850320 | littlefs 0x83 + settings NVS; Launcher v1.0.5+ |
 | `ats-mini-original` | ATS Mini Original | [`esp32-si4732/ats-mini` `v2.47`](https://github.com/esp32-si4732/ats-mini/releases/tag/v2.47) — merged image re-hosted as [this repo `ats-mini-original-v2.47`](https://github.com/wendells01/ats-mini-hub/releases/tag/ats-mini-original-v2.47) (upstream ships only split zips; `v2.46`, `v2.45`, `v2.39` and `v2.38` releases retained as rollback) | 8388608 | 1827104 | littlefs 0x83, 0x70000 |
 | `ats-mini-pv2ksm` | ATS Mini PV2KSM | [`PV2KSM/ats-mini-pv2ksm` `r30D`](https://github.com/PV2KSM/ats-mini-pv2ksm/releases/tag/r30D) OSPI OTA | 2681392 | 2681392 (offset 0) | littlefs + settings NVS |
 | `ats-mini-english` | Chinese Firmware | [this repo `chinese-firmware`](https://github.com/wendells01/ats-mini-hub/releases/tag/chinese-firmware) (version = latest changelog entry 2025-09-22) | 3378864 | 3313328 | spiffs 0x82, 0x70000 |
@@ -133,6 +133,8 @@ Launcher update.
 
 ## ATS Mini FT710 experimental
 
-OSPI build `aa1737d` uses the community ATS Mini firmware and an optional FT-710 inspired layout. Enable it in Settings → UI Layout → FT-710. The build passed CI for OSPI, QSPI and LilyGO, but receiver, display, encoder, scan, persistence and OTA installation have not been verified on physical hardware. The Hub entry is for OSPI ATS Mini hardware only and requires Launcher v1.0.5 or newer; keep a recovery path and the Original firmware available. Scanning retunes the receiver and mutes audio.
+OSPI build `66013ee` uses the community ATS Mini firmware and an optional FT-710 inspired layout. Enable it in Settings → UI Layout → FT-710. The build passed CI for OSPI, QSPI and LilyGO, but receiver, display, encoder, scan, persistence and OTA installation have not been verified on physical hardware. The Hub entry is for OSPI ATS Mini hardware only and requires Launcher v1.0.5 or newer; keep a recovery path and the Original firmware available. Scanning retunes the receiver and mutes audio.
 
-Copyright © 2025 ESP32-SI4732 Radio; upstream firmware is provided under the MIT license. The merged image SHA-256 is `3cc159f512d7bea1923ce31b75f9a3d190cf4a3af24c734b4f6acbc8b05feefc`.
+Copyright © 2025 ESP32-SI4732 Radio; upstream firmware is provided under the MIT license. The merged image SHA-256 is `ac55b906b35ccbf17c1ff04873a75814e6bea7d07b7be7c0ee015de8e7a1bb10`.
+
+Build `66013ee` improves control text legibility and uses a predominantly black theme. The previous experimental `aa1737d` remains available as a rollback.

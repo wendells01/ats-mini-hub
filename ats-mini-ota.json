@@ -63,8 +63,8 @@
       "fid": "ats-mini-ft710",
       "name": "ATS Mini FT710 EXP",
       "author": "esp32-si4732 / community",
-      "version": "exp-aa1737d",
-      "file": "https://github.com/wendells01/ats-mini-hub/releases/download/ats-mini-ft710-aa1737d/ats-mini-ft710-aa1737d-ospi-merged.bin",
+      "version": "exp-66013ee",
+      "file": "https://github.com/wendells01/ats-mini-hub/releases/download/ats-mini-ft710-66013ee/ats-mini-ft710-66013ee-ospi-merged.bin",
       "star": false
     }
   ],
@@ -263,6 +263,27 @@
       "fid": "ats-mini-ft710",
       "star": false,
       "versions": [
+        {
+          "version": "exp-66013ee",
+          "published_at": "2026-11-29T19:53:42Z",
+          "file": "https://github.com/wendells01/ats-mini-hub/releases/download/ats-mini-ft710-66013ee/ats-mini-ft710-66013ee-ospi-merged.bin",
+          "image_size": 8388608,
+          "app_offset": 65536,
+          "app_size": 1850320,
+          "direct_file": "https://api.github.com/repos/wendells01/ats-mini-hub/git/blobs/5a7dda584bb23dcc43ba85d31c30aa1fb069266a",
+          "data_partitions": [
+            {
+              "label": "littlefs",
+              "subtype": 131,
+              "size": 458752
+            },
+            {
+              "label": "settings",
+              "subtype": 2,
+              "size": 65536
+            }
+          ]
+        },
         {
           "version": "exp-aa1737d",
           "published_at": "2026-11-29T19:26:43Z",
