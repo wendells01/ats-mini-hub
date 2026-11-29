@@ -15,8 +15,8 @@
       "fid": "bruce-ats-mini",
       "name": "Bruce ATS Mini",
       "author": "wendells01",
-      "version": "v1.17.1-ats-mini",
-      "file": "https://github.com/wendells01/bruce-ats-mini/releases/download/v1.17.1-ats-mini/Bruce-ats-mini-v1.17.1-ats-mini-merged.bin",
+      "version": "v1.17.2-ats-mini",
+      "file": "https://github.com/wendells01/bruce-ats-mini/releases/download/v1.17.2-ats-mini/Bruce-ats-mini-v1.17.2-ats-mini-merged.bin",
       "star": false
     },
     {
@@ -102,6 +102,15 @@
       "fid": "bruce-ats-mini",
       "star": false,
       "versions": [
+        {
+          "version": "v1.17.2-ats-mini",
+          "published_at": "2026-11-29T13:43:57Z",
+          "file": "https://github.com/wendells01/bruce-ats-mini/releases/download/v1.17.2-ats-mini/Bruce-ats-mini-v1.17.2-ats-mini-merged.bin",
+          "image_size": 3906384,
+          "app_offset": 65536,
+          "app_size": 3840848,
+          "direct_file": "https://api.github.com/repos/wendells01/ats-mini-hub/git/blobs/b087c4d16b8ad88f93f35c3f639d63fa594c4d80"
+        },
         {
           "version": "v1.17.1-ats-mini",
           "published_at": "2026-11-28T23:29:13Z",
