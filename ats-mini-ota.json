@@ -1,5 +1,5 @@
 {
-  "total": 7,
+  "total": 8,
   "page": 1,
   "page_size": 100,
   "items": [
@@ -57,6 +57,14 @@
       "author": "wsalmi",
       "version": "v3.01",
       "file": "https://github.com/wendells01/ats-mini-hub/releases/download/ats-mini-salmer-v3.01/ats-mini-salmer-v3.01-merged.bin",
+      "star": false
+    },
+    {
+      "fid": "ats-mini-ft710",
+      "name": "ATS Mini FT710 EXP",
+      "author": "esp32-si4732 / community",
+      "version": "exp-aa1737d",
+      "file": "https://github.com/wendells01/ats-mini-hub/releases/download/ats-mini-ft710-aa1737d/ats-mini-ft710-aa1737d-ospi-merged.bin",
       "star": false
     }
   ],
@@ -234,6 +242,35 @@
           "app_offset": 65536,
           "app_size": 1722624,
           "direct_file": "https://api.github.com/repos/wendells01/ats-mini-hub/git/blobs/361d39ce2c1e7f9643ef6ee0540da3c9f8b0db4e",
+          "data_partitions": [
+            {
+              "label": "littlefs",
+              "subtype": 131,
+              "size": 458752
+            },
+            {
+              "label": "settings",
+              "subtype": 2,
+              "size": 65536
+            }
+          ]
+        }
+      ]
+    },
+    "ats-mini-ft710": {
+      "name": "ATS Mini FT710 EXP",
+      "author": "esp32-si4732 / community",
+      "fid": "ats-mini-ft710",
+      "star": false,
+      "versions": [
+        {
+          "version": "exp-aa1737d",
+          "published_at": "2026-11-29T19:26:43Z",
+          "file": "https://github.com/wendells01/ats-mini-hub/releases/download/ats-mini-ft710-aa1737d/ats-mini-ft710-aa1737d-ospi-merged.bin",
+          "image_size": 8388608,
+          "app_offset": 65536,
+          "app_size": 1841232,
+          "direct_file": "https://api.github.com/repos/wendells01/ats-mini-hub/git/blobs/64afcadff343f63ea6adc75d7c750654facb09ce",
           "data_partitions": [
             {
               "label": "littlefs",
