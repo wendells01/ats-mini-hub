@@ -7,7 +7,7 @@ Fetched at runtime by the Launcher firmware — see `ats-mini-ota.json`.
 
 | fid | name | source release (tag) | image_size | appSize (app slice) | data partition |
 |---|---|---|---|---|---|
-| `bruce-ats-mini` | Bruce ATS Mini | [`wendells01/bruce-ats-mini` `v1.17.2-ats-mini`](https://github.com/wendells01/bruce-ats-mini/releases/tag/v1.17.2-ats-mini) (ATS Mini hardware profile; previous versions retained as rollback) | 3906384 | 3840848 | spiffs 0x82, USE_REMAINING |
+| `bruce-ats-mini` | Bruce ATS Mini | [`wendells01/bruce-ats-mini` `v1.17.3-ats-mini`](https://github.com/wendells01/bruce-ats-mini/releases/tag/v1.17.3-ats-mini) (ATS Mini hardware profile and battery voltage; previous versions retained as rollback) | 3869936 | 3804400 | spiffs 0x82, USE_REMAINING |
 | `ats-mini-ft710` | ATS Mini FT710 EXP | Experimental OSPI build `66013ee`; physical radio validation pending | 8388608 | 1850320 | littlefs 0x83 + settings NVS; Launcher v1.0.5+ |
 | `ats-mini-original` | ATS Mini Original | [`esp32-si4732/ats-mini` `v2.47`](https://github.com/esp32-si4732/ats-mini/releases/tag/v2.47) — merged image re-hosted as [this repo `ats-mini-original-v2.47`](https://github.com/wendells01/ats-mini-hub/releases/tag/ats-mini-original-v2.47) (upstream ships only split zips; `v2.46`, `v2.45`, `v2.39` and `v2.38` releases retained as rollback) | 8388608 | 1827104 | littlefs 0x83, 0x70000 |
 | `ats-mini-pv2ksm` | ATS Mini PV2KSM | [`PV2KSM/ats-mini-pv2ksm` `r30D`](https://github.com/PV2KSM/ats-mini-pv2ksm/releases/tag/r30D) OSPI OTA | 2681392 | 2681392 (offset 0) | littlefs + settings NVS |
