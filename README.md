@@ -9,7 +9,7 @@ Fetched at runtime by the Launcher firmware — see `ats-mini-ota.json`.
 |---|---|---|---|---|---|
 | `bruce-ats-mini` | Bruce ATS Mini | [`wendells01/bruce-ats-mini` `v1.17.4-ats-mini`](https://github.com/wendells01/bruce-ats-mini/releases/tag/v1.17.4-ats-mini) (BLE API startup and screen stream fixes; physical tests pending; previous versions retained as rollback) | 3871568 | 3806032 | spiffs 0x82, USE_REMAINING |
 | `ats-mini-ft710` | ATS Mini FT710 EXP | Experimental OSPI build `66013ee`; physical radio validation pending | 8388608 | 1850320 | littlefs 0x83 + settings NVS; Launcher v1.0.5+ |
-| `ats-mini-original` | ATS Mini Original | [`esp32-si4732/ats-mini` `v2.48`](https://github.com/esp32-si4732/ats-mini/releases/tag/v2.48) OSPI OTA, mirrored automatically (older versions retained for rollback) | 1829424 | 1829424 (offset 0) | littlefs 0x83, 0x70000 |
+| `ats-mini-original` | ATS Mini Original | [`esp32-si4732/ats-mini` `v2.47`](https://github.com/esp32-si4732/ats-mini/releases/tag/v2.47) — merged image re-hosted as [this repo `ats-mini-original-v2.47`](https://github.com/wendells01/ats-mini-hub/releases/tag/ats-mini-original-v2.47) (upstream ships only split zips; `v2.46`, `v2.45`, `v2.39` and `v2.38` releases retained as rollback) | 8388608 | 1827104 | littlefs 0x83, 0x70000 |
 | `ats-mini-pv2ksm` | ATS Mini PV2KSM | [`PV2KSM/ats-mini-pv2ksm` `r30D`](https://github.com/PV2KSM/ats-mini-pv2ksm/releases/tag/r30D) OSPI OTA | 2681392 | 2681392 (offset 0) | littlefs + settings NVS |
 | `ats-mini-english` | Chinese Firmware | [this repo `chinese-firmware`](https://github.com/wendells01/ats-mini-hub/releases/tag/chinese-firmware) (version = latest changelog entry 2025-09-22) | 3378864 | 3313328 | spiffs 0x82, 0x70000 |
 | `ats-mini-marauder` | ATS-Mini Marauder | [this repo `marauder-firmware`](https://github.com/wendells01/ats-mini-hub/releases/tag/marauder-firmware) (version = in-binary build-date string) | 8388608 | 2022928 | littlefs 0x83, 0x70000 |
@@ -123,14 +123,10 @@ activating it. Original release URLs remain in `file` for older Launchers.
 The Launcher caches the catalog for 60 seconds to reduce API requests; GitHub's
 unauthenticated API rate limits still apply.
 
-The `Sync Original OTA` GitHub Actions workflow checks upstream every six hours
-and can also be run manually. It selects only stable, newer OSPI OTA releases,
-checks the upstream SHA-256, size and ESP32-S3 image structure and checksum,
-then commits the image and catalog together. Failures leave the published
-catalog unchanged. GitHub scheduling may be delayed. Other firmware families
-still require manual catalog updates. Older Launchers without catalog app ranges
-may not support newly mirrored standalone OTA images; select an older version
-or update the Launcher. A family whose data
+For a new compatible release, verify the source and board variant, place its
+binary in `firmware-api/`, compute `git hash-object` and update `direct_file`,
+`image_size`, `app_offset` and `app_size` together before publishing. This is
+a manual update, not an automatic upstream polling service. A family whose data
 layout differs from the built-in table ships `data_partitions`; only a change
 the catalog cannot express (e.g. a different app partition table) still needs a
 Launcher update.
