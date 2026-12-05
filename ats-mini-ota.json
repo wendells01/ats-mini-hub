@@ -7,8 +7,8 @@
       "fid": "ats-mini-original",
       "name": "ATS Mini Original",
       "author": "esp32-si4732",
-      "version": "v2.48",
-      "file": "https://github.com/esp32-si4732/ats-mini/releases/download/v2.48/ats-mini-v2.48-ospi-ota.bin",
+      "version": "v2.49",
+      "file": "https://github.com/esp32-si4732/ats-mini/releases/download/v2.49/ats-mini-v2.49-ospi-ota.bin",
       "star": false
     },
     {
@@ -75,6 +75,15 @@
       "fid": "ats-mini-original",
       "star": false,
       "versions": [
+        {
+          "version": "v2.49",
+          "published_at": "2026-12-05T09:38:04Z",
+          "file": "https://github.com/esp32-si4732/ats-mini/releases/download/v2.49/ats-mini-v2.49-ospi-ota.bin",
+          "image_size": 1830592,
+          "app_offset": 0,
+          "app_size": 1830592,
+          "direct_file": "https://api.github.com/repos/wendells01/ats-mini-hub/git/blobs/79c31f85fc76ee28cee74754334b2fa6c4d24b2c"
+        },
         {
           "version": "v2.48",
           "published_at": "2026-11-30T08:32:08Z",
